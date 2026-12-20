@@ -4,15 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BalaSiti — частный детский сад в Алматы</title>
-  <meta name="description" content="BalaSiti — частный детский сад в Алматы с 2017 года. Два филиала: мкр. Атамекен, 121 и ул. Жуалы, 103. Группы для малышей до 3 лет и подготовка к школе. Рейтинг 4,9 в 2ГИС.">
+  <meta name="description" content="BalaSiti — частный детский сад в Алматы с 2017 года. Два филиала: мкр. Атамекен, 121 и ул. Жуалы, 105. Принимаем детей 2–6 лет, Монтессори, английский, логопед, 5-разовое халал-питание. Рейтинг 4,9 в 2ГИС.">
   <meta property="og:title" content="BalaSiti — частный детский сад в Алматы">
-  <meta property="og:description" content="Садик, в который ребёнок идёт без слёз. Атамекен, 121 и Жуалы, 103.">
+  <meta property="og:description" content="Садик, в который ребёнок идёт без слёз. Атамекен, 121 и Жуалы, 105.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#F6EFE3">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:image" content="https://tammat11.github.io/Balasiti/img/santas.jpg">
+  <meta name="theme-color" content="#FFF8F1">
+  <link rel="icon" href="img/logo.jpg" type="image/jpeg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -21,7 +22,9 @@
     "name": "BalaSiti",
     "legalName": "ТОО «BalaSiti»",
     "telephone": "+7 777 282 92 92",
+    "openingHours": "08:00-18:00",
     "email": "balasiti@mail.ru",
+    "sameAs": ["https://instagram.com/balasiti_atameken"],
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "мкр. Атамекен, 121",
@@ -36,19 +39,24 @@
 </head>
 <body class="preload">
 
+<!-- Reusable doodles -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="d-star" viewBox="0 0 40 40"><path d="M20 3 L24.5 15 L37 15.5 L27 23.5 L30.5 36 L20 28.5 L9.5 36 L13 23.5 L3 15.5 L15.5 15 Z" fill="currentColor" stroke="#4A1F5C" stroke-width="2.5" stroke-linejoin="round"/></symbol>
+  <symbol id="d-heart" viewBox="0 0 40 40"><path d="M20 35 C6 25 3 17 7 10.5 C11 5 17 6.5 20 11.5 C23 6.5 29 5 33 10.5 C37 17 34 25 20 35 Z" fill="currentColor" stroke="#4A1F5C" stroke-width="2.5" stroke-linejoin="round"/></symbol>
+  <symbol id="d-cloud" viewBox="0 0 80 44"><path d="M18 40 C6 40 4 26 14 23 C13 12 27 7 33 15 C38 4 58 6 58 19 C70 17 76 30 66 38 C64 39.5 62 40 60 40 Z" fill="#fff" stroke="#4A1F5C" stroke-width="2.5" stroke-linejoin="round"/></symbol>
+  <symbol id="d-squiggle" viewBox="0 0 120 16" preserveAspectRatio="none"><path d="M3 10 Q13 2 23 10 T43 10 T63 10 T83 10 T103 10 T117 8" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></symbol>
+  <symbol id="d-crown" viewBox="0 0 48 34"><path d="M4 28 L2 8 L14 17 L24 3 L34 17 L46 8 L44 28 Z" fill="#F7C548" stroke="#4A1F5C" stroke-width="2.5" stroke-linejoin="round"/><circle cx="24" cy="21" r="3" fill="#E04A8F"/></symbol>
+</svg>
+
 <header class="top">
   <div class="wrap top__row">
     <a class="logo" href="#" aria-label="BalaSiti, на главную">
-      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
-        <rect x="4" y="18" width="14" height="18" rx="2" fill="#1F5C4E"/>
-        <rect x="20" y="12" width="16" height="24" rx="2" fill="#D2582B"/>
-        <path d="M2 19 L11 9 L20 19 Z" fill="#F2B33D"/>
-        <circle cx="28" cy="22" r="3" fill="#F6EFE3"/>
-      </svg>
-      <span>Bala<b>Siti</b></span>
+      <img src="img/logo.jpg" alt="" width="48" height="48">
+      <span>BalaSiti</span>
     </a>
     <nav class="nav" aria-label="Разделы">
       <a href="#about">О садике</a>
+      <a href="#day">Наш день</a>
       <a href="#groups">Группы</a>
       <a href="#reviews">Отзывы</a>
       <a href="#branches">Филиалы</a>
@@ -59,159 +67,207 @@
 
 <main>
 
+  <!-- Hero -->
   <section class="hero">
     <div class="wrap hero__grid">
       <div class="hero__text">
-        <p class="kicker">Частный детский сад · Алматы · с 2017 года</p>
-        <h1>Садик, куда ребёнок идёт <em>без&nbsp;слёз</em></h1>
-        <p class="lead">Так о BalaSiti чаще всего пишут родители. Тёплые апай, праздники, которые дети ждут, и подготовка к школе — в двух филиалах: на Атамекене и на Жуалы.</p>
+        <p class="hand hand--plum">Привет, мамы и папы!</p>
+        <h1>Садик, куда ребёнок идёт <span class="mark">без&nbsp;слёз<svg class="mark__line" aria-hidden="true"><use href="#d-squiggle"/></svg></span></h1>
+        <p class="lead">Так о BalaSiti чаще всего пишут родители. Добрые апай, праздники, которые дети ждут весь месяц, и подготовка к школе — на Атамекене и на Жуалы.</p>
         <div class="hero__actions">
           <a class="btn" href="#visit">Прийти на знакомство</a>
           <a class="link-call" href="tel:+77772829292">+7 777 282 92 92</a>
         </div>
+        <a class="rating" href="https://2gis.kz/almaty/firm/70000001055765810/tab/reviews" target="_blank" rel="noopener">
+          <span class="rating__num">4,9</span>
+          <span class="rating__stars" aria-hidden="true">★★★★★</span>
+          <span class="rating__txt">44 подтверждённые оценки в 2ГИС</span>
+        </a>
       </div>
 
-      <figure class="hero__art" aria-hidden="true">
-        <svg viewBox="0 0 520 480">
-          <g class="sun">
-            <circle cx="410" cy="92" r="46" fill="#F2B33D"/>
-            <g stroke="#F2B33D" stroke-width="8" stroke-linecap="round">
-              <line x1="410" y1="20" x2="410" y2="4"/>
-              <line x1="470" y1="40" x2="482" y2="28"/>
-              <line x1="484" y1="92" x2="500" y2="92"/>
-              <line x1="470" y1="146" x2="482" y2="158"/>
-              <line x1="350" y1="40" x2="338" y2="28"/>
-            </g>
-          </g>
-          <path d="M0 420 Q130 388 260 412 T520 404 V480 H0 Z" fill="#1F5C4E"/>
-          <rect x="88" y="232" width="150" height="190" rx="6" fill="#D2582B"/>
-          <path d="M70 240 L163 150 L256 240 Z" fill="#2B2420"/>
-          <rect x="116" y="272" width="40" height="40" rx="20" fill="#F6EFE3"/>
-          <rect x="174" y="272" width="40" height="40" rx="4" fill="#F6EFE3"/>
-          <rect x="140" y="340" width="46" height="82" rx="23" fill="#F2B33D"/>
-          <rect x="250" y="290" width="92" height="132" rx="6" fill="#9CC3D5"/>
-          <circle cx="296" cy="330" r="16" fill="#F6EFE3"/>
-          <rect x="270" y="370" width="52" height="12" rx="6" fill="#1F5C4E"/>
-          <rect x="352" y="352" width="70" height="70" rx="6" fill="#F2B33D"/>
-          <text x="387" y="400" text-anchor="middle" font-family="Literata, serif" font-size="40" font-weight="700" fill="#2B2420">Ә</text>
-          <g fill="none" stroke="#D2582B" stroke-width="5" stroke-linecap="round"><path d="M64 150 V118 c0 -26 -34 -26 -34 -4 c0 14 18 14 18 2"/><path d="M64 118 c0 -26 34 -26 34 -4 c0 14 -18 14 -18 2"/></g>
-          <g class="kite">
-            <path d="M300 120 L330 160 L300 210 L270 160 Z" fill="#1F5C4E"/>
-            <path d="M300 210 q-14 30 6 50 q18 18 0 44" fill="none" stroke="#2B2420" stroke-width="3"/>
-          </g>
-        </svg>
-      </figure>
+      <div class="hero__photos">
+        <svg class="doodle doodle--cloud" aria-hidden="true"><use href="#d-cloud"/></svg>
+        <svg class="doodle doodle--star" aria-hidden="true"><use href="#d-star"/></svg>
+        <svg class="doodle doodle--heart" aria-hidden="true"><use href="#d-heart"/></svg>
+        <figure class="polaroid polaroid--a">
+          <img src="img/santas.jpg" alt="Малыши в костюмах Деда Мороза держат свои рисунки" width="720" height="1280">
+          <figcaption>маленькие Аязы</figcaption>
+        </figure>
+        <figure class="polaroid polaroid--b">
+          <img src="img/newyear-boy.jpg" alt="Мальчик в золотом новогоднем костюме" width="720" height="1280">
+          <figcaption>звезда утренника</figcaption>
+        </figure>
+        <figure class="polaroid polaroid--c">
+          <img src="img/painting.jpg" alt="Девочка рисует красками за столом на улице" width="320" height="568">
+          <figcaption>рисуем на улице</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
-  <section class="facts" aria-label="Коротко">
-    <div class="wrap facts__row">
-      <div class="fact"><b>4,9</b><span>рейтинг в 2ГИС<br>по 44 подтверждённым оценкам</span></div>
-      <div class="fact"><b>2</b><span>филиала<br>Атамекен и Жуалы</span></div>
-      <div class="fact"><b>08:00</b><span>открываемся<br>в будние дни</span></div>
-      <div class="fact"><b>2017</b><span>год, когда<br>открылся BalaSiti</span></div>
+  <!-- Stickers -->
+  <section class="stickers" aria-label="Коротко о садике">
+    <div class="wrap stickers__row">
+      <div class="sticker sticker--pink"><b>2–6</b><span>лет — принимаем<br>малышей</span></div>
+      <div class="sticker sticker--mint"><b>8–18</b><span>часов — работаем<br>с 8:00 до 18:00</span></div>
+      <div class="sticker sticker--butter"><b>5 раз</b><span>в день кормим,<br>питание халал</span></div>
+      <div class="sticker sticker--lilac"><b>онлайн</b><span>камера — видно<br>ребёнка в группе</span></div>
     </div>
   </section>
 
+  <!-- About -->
   <section class="about" id="about">
-    <div class="wrap about__grid">
-      <div class="about__intro">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="hand">почему нас выбирают</p>
         <h2>Что родители пишут о нас — то и обещаем</h2>
-        <p class="muted">Красивые слова придумывать не стали. Ниже — то, за что BalaSiti благодарят семьи, которые ходят к нам годами.</p>
       </div>
-      <ol class="points">
-        <li>
+      <ul class="cards">
+        <li class="card card--pink">
+          <svg class="card__ico" viewBox="0 0 48 48" aria-hidden="true"><use href="#d-heart" x="4" y="4" width="40" height="40" style="color:#FF8FB5"/></svg>
           <h3>Апай, которых дети любят</h3>
-          <p>Воспитатель занимается каждым ребёнком и смотрит за ним как за своим. Малыши привыкают быстро — даже те, кому ещё нет двух лет.</p>
+          <p>Воспитатель смотрит за каждым ребёнком как за своим. Малыши привыкают быстро — даже те, кому ещё нет двух лет.</p>
         </li>
-        <li>
+        <li class="card card--butter">
+          <svg class="card__ico" viewBox="0 0 48 48" aria-hidden="true"><use href="#d-star" x="4" y="4" width="40" height="40" style="color:#F7C548"/></svg>
           <h3>Праздники, о которых говорят дома</h3>
-          <p>Новогодние утренники, Наурыз, тематические дни. Залы к праздникам оформляем полностью.</p>
+          <p>Новогодние утренники, Наурыз, дни рождения. К каждому празднику садик украшаем целиком.</p>
         </li>
-        <li>
-          <h3>Казахский язык и ценности</h3>
-          <p>Есть группы с обучением на казахском. По утрам дети поют гимн Казахстана, на праздниках — национальные традиции.</p>
+        <li class="card card--mint">
+          <svg class="card__ico" viewBox="0 0 48 48" aria-hidden="true"><text x="24" y="36" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="900" font-size="34" fill="#2E8A6A">Ә</text></svg>
+          <h3>Казахский язык и традиции</h3>
+          <p>Есть группы с обучением на казахском. По утрам дети поют гимн, на Наурыз — национальные костюмы и дастархан.</p>
         </li>
-        <li>
-          <h3>Чисто, всё новое, без сборов</h3>
-          <p>Игрушки и инвентарь покупают учредители, а не родители. В садике чисто, мебель и материалы новые.</p>
+        <li class="card card--sky">
+          <svg class="card__ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="22" width="14" height="18" rx="3" fill="#7DB8F0" stroke="#4A1F5C" stroke-width="2.5"/><rect x="24" y="14" width="16" height="26" rx="3" fill="#FF8FB5" stroke="#4A1F5C" stroke-width="2.5"/><circle cx="32" cy="24" r="3" fill="#fff"/></svg>
+          <h3>Montessori, English, логопед</h3>
+          <p>Занятия по системе Монтессори, английский — иногда прямо на свежем воздухе, логопед, песочная терапия и шахматы.</p>
         </li>
-        <li>
-          <h3>Вкусно кормим</h3>
-          <p>Родители отдельно отмечают в отзывах еду — дети едят с аппетитом.</p>
+        <li class="card card--lilac">
+          <svg class="card__ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 24 H40 C40 34 33 40 24 40 C15 40 8 34 8 24 Z" fill="#B89CF5" stroke="#4A1F5C" stroke-width="2.5" stroke-linejoin="round"/><path d="M18 18 q-3 -5 0 -9 M26 18 q-3 -5 0 -9 M34 18 q-3 -5 0 -9" fill="none" stroke="#4A1F5C" stroke-width="2.5" stroke-linecap="round"/></svg>
+          <h3>Пять раз в день, халал</h3>
+          <p>Пятиразовое халал-питание. Еду родители отдельно хвалят в отзывах — дети едят с аппетитом.</p>
         </li>
-        <li>
-          <h3>Готовим к школе</h3>
-          <p>Ребёнок может прийти к нам в полтора-два года и выйти уже из группы подготовки к школе.</p>
+        <li class="card card--peach">
+          <svg class="card__ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 38 L34 10 L40 15 L18 42 L10 44 Z" fill="#FFB27A" stroke="#4A1F5C" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 15 l6 5" stroke="#4A1F5C" stroke-width="2.5"/></svg>
+          <h3>Чисто, всё новое, онлайн-камера</h3>
+          <p>Игрушки и материалы покупают учредители, а не родители. В группах камеры — можно посмотреть, как проходит день.</p>
         </li>
-      </ol>
+      </ul>
     </div>
   </section>
 
+  <!-- Day / gallery -->
+  <section class="day" id="day">
+    <svg class="wave wave--top" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 V30 Q120 0 240 30 T480 30 T720 30 T960 30 T1200 30 T1440 30 V60 Z" fill="#F3EAFF"/></svg>
+    <div class="wrap">
+      <div class="section-head section-head--row">
+        <div>
+          <p class="hand">из нашего Instagram</p>
+          <h2>Чем мы заняты днём</h2>
+        </div>
+        <div class="strip-nav">
+          <a class="link" href="https://instagram.com/balasiti_atameken" target="_blank" rel="noopener">@balasiti_atameken →</a>
+          <button class="arrow" type="button" data-dir="-1" aria-label="Листать назад">←</button>
+          <button class="arrow" type="button" data-dir="1" aria-label="Листать вперёд">→</button>
+        </div>
+      </div>
+      <div class="strip" tabindex="0" aria-label="Фотографии из жизни садика, листаются вбок">
+        <figure class="snap snap--r2"><img src="img/matinee.jpg" alt="Новогодний утренник: сцена с ёлкой и сказочным замком" loading="lazy" width="720" height="1280"><figcaption>новогодний утренник</figcaption></figure>
+        <figure class="snap snap--r3"><img src="img/speech.jpg" alt="Мальчик показывает карточки с подписями на казахском на занятии по развитию речи" loading="lazy" width="720" height="1280"><figcaption>учимся говорить</figcaption></figure>
+        <figure class="snap snap--r1"><img src="img/plasticine.jpg" alt="Коробка с разноцветным пластилином" loading="lazy" width="320" height="568"><figcaption>лепим</figcaption></figure>
+        <figure class="snap snap--r2"><img src="img/painting.jpg" alt="Девочка рисует красками" loading="lazy" width="320" height="568"><figcaption>рисуем</figcaption></figure>
+        <figure class="snap snap--r3"><img src="img/cutting.jpg" alt="Мальчик вырезает ножницами рыбок из бумаги" loading="lazy" width="320" height="568"><figcaption>вырезаем рыбок</figcaption></figure>
+        <figure class="snap snap--r1"><img src="img/lego.jpg" alt="Девочка играет с конструктором" loading="lazy" width="320" height="568"><figcaption>строим</figcaption></figure>
+        <figure class="snap snap--r2"><img src="img/walk.jpg" alt="Малыши гуляют на лужайке" loading="lazy" width="320" height="568"><figcaption>гуляем</figcaption></figure>
+        <figure class="snap snap--r3"><img src="img/birthday.jpg" alt="Праздничный торт со свечой в виде цифры 5" loading="lazy" width="320" height="568"><figcaption>празднуем 5 лет!</figcaption></figure>
+        <figure class="snap snap--r1"><img src="img/playground.jpg" alt="Дети на игровой площадке" loading="lazy" width="320" height="568"><figcaption>играем на площадке</figcaption></figure>
+        <figure class="snap snap--r2"><img src="img/pajama.jpg" alt="Дети в пижамах смотрят мультфильм на большом экране" loading="lazy" width="720" height="970"><figcaption>пижамная вечеринка</figcaption></figure>
+        <figure class="snap snap--r3"><img src="img/dressing.jpg" alt="Дети с воспитателем одеваются на зимнюю прогулку" loading="lazy" width="720" height="1024"><figcaption>собираемся гулять</figcaption></figure>
+      </div>
+    </div>
+    <svg class="wave wave--bottom" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 V30 Q120 60 240 30 T480 30 T720 30 T960 30 T1200 30 T1440 30 V0 Z" fill="#F3EAFF"/></svg>
+  </section>
+
+  <!-- Groups -->
   <section class="groups" id="groups">
     <div class="wrap">
-      <h2>Группы по возрасту</h2>
-      <p class="muted narrow">Состав групп и свободные места зависят от филиала. Напишите нам — расскажем, куда сейчас можно прийти.</p>
+      <div class="section-head">
+        <p class="hand">по возрасту</p>
+        <h2>Группы</h2>
+        <p class="muted narrow">У каждой группы своё имя — Балапан, Бөбек, Ботақан, Зерек, Айгөлек, Жұлдыздар… Свободные места зависят от филиала: напишите, расскажем, куда можно прийти.</p>
+      </div>
       <div class="groups__row">
-        <article class="group group--a">
-          <span class="group__age">до 3 лет</span>
+        <article class="group group--pink">
+          <div class="group__pic"><img src="img/santas.jpg" alt="" loading="lazy" width="720" height="1280" style="object-position:50% 62%"></div>
+          <span class="chip">2–3 года</span>
           <h3>Ясельная</h3>
-          <p>Мягкая адаптация, режим сна и питания, первые занятия через игру.</p>
+          <p>Мягкая адаптация, режим сна и питания, первые занятия через игру и сенсорику.</p>
         </article>
-        <article class="group group--b">
-          <span class="group__age">3–5 лет</span>
+        <article class="group group--mint">
+          <div class="group__pic"><img src="img/lego.jpg" alt="" loading="lazy" width="320" height="568" style="object-position:50% 45%"></div>
+          <span class="chip">3–5 лет</span>
           <h3>Младшая и средняя</h3>
-          <p>Развитие речи, творчество, музыка, подвижные игры. Дети готовят номера к утренникам.</p>
+          <p>Монтессори, английский, рисование и лепка, музыка. Дети готовят номера к утренникам.</p>
         </article>
-        <article class="group group--c">
-          <span class="group__age">5–6 лет</span>
+        <article class="group group--butter">
+          <div class="group__pic"><img src="img/speech.jpg" alt="" loading="lazy" width="720" height="1280" style="object-position:50% 30%"></div>
+          <span class="chip">5–6 лет</span>
           <h3>Подготовка к школе</h3>
-          <p>Чтение, счёт, письмо, умение сидеть на занятии и слушать учителя.</p>
+          <p>Чтение, счёт, письмо, умение слушать учителя и сидеть на занятии.</p>
         </article>
       </div>
     </div>
   </section>
 
+  <!-- Reviews -->
   <section class="reviews" id="reviews">
     <div class="wrap">
-      <div class="reviews__head">
-        <h2>Родители о нас</h2>
-        <a class="link" href="https://2gis.kz/almaty/firm/70000001055765810/tab/reviews" target="_blank" rel="noopener">Все отзывы в 2ГИС →</a>
+      <div class="section-head section-head--row">
+        <div>
+          <p class="hand">отзывы из 2ГИС</p>
+          <h2>Родители о нас</h2>
+        </div>
+        <a class="link" href="https://2gis.kz/almaty/firm/70000001055765810/tab/reviews" target="_blank" rel="noopener">Все отзывы →</a>
       </div>
-      <div class="reviews__grid">
-        <blockquote class="review review--wide">
-          <p>«Ходим с 2019 года. Двоих выпустила, сейчас третий ходит. Профессиональные воспитатели, много обучающих программ, вкусная еда и отличные утренники. Прошли много других садов — и частных, и государственных».</p>
-          <footer>Жанна Ш. · 2ГИС</footer>
+      <div class="bubbles">
+        <blockquote class="bubble bubble--plum">
+          <p>«Ходим с 2019 года. Двоих выпустила, сейчас третий ходит. Профессиональные воспитатели, много обучающих программ, вкусная еда и отличные утренники».</p>
+          <footer><span class="ava">Ж</span>Жанна Ш.</footer>
         </blockquote>
-        <blockquote class="review">
-          <p>«Сыну скоро два годика, самый младший. С утра идёт спокойно, с удовольствием, без слёз. Очень любит свою Адема апай».</p>
-          <footer>Шахноза У. · 2ГИС</footer>
+        <blockquote class="bubble bubble--pink">
+          <p>«Сыну скоро два годика. С утра идёт спокойно, с удовольствием, без слёз. Очень любит свою Адема апай».</p>
+          <footer><span class="ava">Ш</span>Шахноза У.</footer>
         </blockquote>
-        <blockquote class="review review--kz" lang="kk">
-          <p>«Осы балабақшаға келгенімізге еш өкінбейміз! Апайлары балалардың көңіліне қарап жүреді. Әрқашан неше түрлі қызықты сабақтар, мейрамдар өткізеді».</p>
-          <footer>Адиль М. · 2ГИС</footer>
+        <blockquote class="bubble bubble--mint" lang="kk">
+          <p>«Осы балабақшаға келгенімізге еш өкінбейміз! Апайлары балалардың көңіліне қарап жүреді. Әрқашан қызықты сабақтар, мейрамдар өткізеді».</p>
+          <footer><span class="ava">А</span>Адиль М.</footer>
         </blockquote>
-        <blockquote class="review">
-          <p>«В садике очень чисто, везде всё новое, игрушки учредители покупают сами, не возлагая это на родителей. По утрам поют гимн РК».</p>
-          <footer>Индира · 2ГИС</footer>
+        <blockquote class="bubble bubble--butter">
+          <p>«В садике очень чисто, везде всё новое, игрушки учредители покупают сами. По утрам поют гимн РК».</p>
+          <footer><span class="ava">И</span>Индира</footer>
         </blockquote>
-        <blockquote class="review">
-          <p>«Айгерим апай — очень добрая, внимательная и заботливая. Ребёнок с радостью ходит в садик, чувствуется тёплое отношение к детям».</p>
-          <footer>Мадина Ж. · группа Dara kids</footer>
+        <blockquote class="bubble bubble--lilac">
+          <p>«Айгерим апай — очень добрая, внимательная и заботливая. Ребёнок с радостью ходит в садик».</p>
+          <footer><span class="ava">М</span>Мадина Ж., группа Dara kids</footer>
         </blockquote>
       </div>
     </div>
   </section>
 
+  <!-- Visit -->
   <section class="visit" id="visit">
-    <div class="wrap visit__grid">
-      <div>
+    <div class="wrap visit__box">
+      <svg class="doodle doodle--crown" aria-hidden="true"><use href="#d-crown"/></svg>
+      <div class="visit__text">
+        <p class="hand hand--light">ждём в гости</p>
         <h2>Приходите знакомиться</h2>
-        <p>Покажем группы и познакомим с воспитателем. Расскажем про стоимость, режим дня и свободные места. Чтобы мы точно вас встретили — договоритесь о времени заранее.</p>
-        <ul class="visit__contacts">
+        <p>Покажем группы и познакомим с воспитателем. Расскажем про стоимость, режим дня и свободные места. Договоритесь о времени заранее — так мы точно вас встретим.</p>
+        <ul class="contacts">
+          <li><span>WhatsApp</span><a href="https://wa.me/77007779822" target="_blank" rel="noopener">+7 700 777 98 22</a></li>
           <li><span>Телефон</span><a href="tel:+77772829292">+7 777 282 92 92</a></li>
           <li><span>Почта</span><a href="mailto:balasiti@mail.ru">balasiti@mail.ru</a></li>
-          <li><span>Instagram</span><a href="https://instagram.com/balasiti_kindergarten1348" target="_blank" rel="noopener">@balasiti_kindergarten1348</a></li>
+          <li><span>Instagram</span><a href="https://instagram.com/balasiti_atameken" target="_blank" rel="noopener">@balasiti_atameken</a></li>
         </ul>
       </div>
 
@@ -226,7 +282,7 @@
         <label>Филиал
           <select name="branch">
             <option>мкр. Атамекен, 121</option>
-            <option>ул. Жуалы, 103</option>
+            <option>ул. Жуалы, 105</option>
             <option>Пока не знаю</option>
           </select>
         </label>
@@ -237,21 +293,29 @@
     </div>
   </section>
 
+  <!-- Branches -->
   <section class="branches" id="branches">
     <div class="wrap">
-      <h2>Два филиала</h2>
+      <div class="section-head">
+        <p class="hand">где мы</p>
+        <h2>Два филиала</h2>
+      </div>
       <div class="branches__row">
         <article class="branch">
-          <span class="branch__tag">Ауэзовский район</span>
-          <h3>мкр. Атамекен, 121</h3>
-          <p>Трёхэтажное кирпичное здание. Индекс 050052.</p>
-          <a class="link" href="https://2gis.kz/almaty/firm/70000001055765810" target="_blank" rel="noopener">Открыть в 2ГИС →</a>
+          <span class="pin" aria-hidden="true">1</span>
+          <div>
+            <h3>мкр. Атамекен, 121</h3>
+            <p>Ауэзовский район. Трёхэтажное здание, индекс 050052.</p>
+            <a class="link" href="https://2gis.kz/almaty/firm/70000001055765810" target="_blank" rel="noopener">Открыть в 2ГИС →</a>
+          </div>
         </article>
         <article class="branch">
-          <span class="branch__tag">Наурызбайский район</span>
-          <h3>ул. Жуалы, 103</h3>
-          <p>Второй филиал BalaSiti, рейтинг 4,9 в 2ГИС.</p>
-          <a class="link" href="https://2gis.kz/almaty/firm/70000001029766236" target="_blank" rel="noopener">Открыть в 2ГИС →</a>
+          <span class="pin pin--mint" aria-hidden="true">2</span>
+          <div>
+            <h3>ул. Жуалы, 105</h3>
+            <p>Наурызбайский район, мкр. Калкаман. Рейтинг 4,9 в 2ГИС.</p>
+            <a class="link" href="https://2gis.kz/almaty/firm/70000001029766236" target="_blank" rel="noopener">Открыть в 2ГИС →</a>
+          </div>
         </article>
       </div>
     </div>
@@ -260,22 +324,25 @@
 </main>
 
 <footer class="foot">
-  <div class="wrap foot__grid">
-    <div>
-      <a class="logo logo--light" href="#"><span>Bala<b>Siti</b></span></a>
-      <p class="foot__small">Частный детский сад в Алматы.<br>Открываемся в 08:00.</p>
+  <svg class="wave wave--foot" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 V30 Q120 0 240 30 T480 30 T720 30 T960 30 T1200 30 T1440 30 V60 Z" fill="#4A1F5C"/></svg>
+  <div class="foot__inner">
+    <div class="wrap foot__grid">
+      <div>
+        <a class="logo logo--light" href="#"><img src="img/logo.jpg" alt="" width="48" height="48"><span>BalaSiti</span></a>
+        <p class="foot__small">Частный детский сад в Алматы.<br>Работаем с 8:00 до 18:00.</p>
+      </div>
+      <dl class="req">
+        <div><dt>Организация</dt><dd>ТОО «BalaSiti»</dd></div>
+        <div><dt>БИН</dt><dd>171140040028</dd></div>
+        <div><dt>ИИК</dt><dd>KZ38722S000002531149 (KZT)</dd></div>
+        <div><dt>Банк</dt><dd>АО «Kaspi Bank», БИК CASPKZKA</dd></div>
+        <div><dt>Директор</dt><dd>Акилова Б. А.</dd></div>
+        <div><dt>Ответственное лицо</dt><dd>Оразбаева М. Н.</dd></div>
+        <div><dt>Адрес</dt><dd>050052, Алматы, мкр. Атамекен, 121</dd></div>
+      </dl>
     </div>
-    <dl class="req">
-      <div><dt>Организация</dt><dd>ТОО «BalaSiti»</dd></div>
-      <div><dt>БИН</dt><dd>171140040028</dd></div>
-      <div><dt>ИИК</dt><dd>KZ38722S000002531149 (KZT)</dd></div>
-      <div><dt>Банк</dt><dd>АО «Kaspi Bank», БИК CASPKZKA</dd></div>
-      <div><dt>Директор</dt><dd>Акилова Б. А.</dd></div>
-      <div><dt>Ответственное лицо</dt><dd>Оразбаева М. Н.</dd></div>
-      <div><dt>Адрес</dt><dd>050052, Алматы, мкр. Атамекен, 121</dd></div>
-    </dl>
+    <div class="wrap foot__bottom">© <span id="year">2026</span> ТОО «BalaSiti»</div>
   </div>
-  <div class="wrap foot__bottom">© <span id="year">2026</span> ТОО «BalaSiti»</div>
 </footer>
 
 <script src="script.js"></script>
